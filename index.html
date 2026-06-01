@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>CompTIA A+ Study Tool | 220-1201 &amp; 220-1202</title>
+
+  <!-- ── Primary Meta ─────────────────────────────────────────────────────── -->
+  <meta name="description" content="Free CompTIA A+ study tool covering Core 1 (220-1201) and Core 2 (220-1202). 406 flashcards, 160 practice quiz questions, 110+ glossary terms, and 10 cheat sheets. Works offline. No signup required.">
+  <meta name="keywords" content="CompTIA A+, 220-1201, 220-1202, Core 1, Core 2, A+ study guide, A+ flashcards, A+ practice quiz, A+ exam prep, IT certification, free study tool">
+  <meta name="author" content="CompTIA A+ Study Tool">
+  <meta name="theme-color" content="#00d4ff">
+
+  <!-- ── Open Graph / Facebook ────────────────────────────────────────────── -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CompTIA A+ Study Tool | 220-1201 &amp; 220-1202">
+  <meta property="og:description" content="Free, offline-capable study tool for the CompTIA A+ exam. 406 flashcards, 160 practice questions, glossary, cheat sheets &amp; progress tracking — no signup needed.">
+  <meta property="og:image" content="thumbnail.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CompTIA A+ Study Tool — dark terminal dashboard showing exam domains, flashcards and quiz stats">
+  <meta property="og:locale" content="en_US">
+
+  <!-- ── Twitter Card ──────────────────────────────────────────────────────── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CompTIA A+ Study Tool | 220-1201 &amp; 220-1202">
+  <meta name="twitter:description" content="Free, offline-capable study tool for the CompTIA A+ exam. 406 flashcards, 160 practice questions, glossary, cheat sheets &amp; progress tracking — no signup needed.">
+  <meta name="twitter:image" content="thumbnail.svg">
+  <meta name="twitter:image:alt" content="CompTIA A+ Study Tool — dark terminal dashboard showing exam domains, flashcards and quiz stats">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ═══════════════════════════════════════════════════════ SIDEBAR NAV -->
+  <nav id="sidebar">
+    <div class="nav-logo">
+      <div class="logo-badge">A+</div>
+      <div class="logo-text">
+        <div class="logo-title">CompTIA A+</div>
+        <div class="logo-sub">Study Tool</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <button class="nav-btn active" data-section="dashboard">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        <span>Dashboard</span>
+      </button>
+      <button class="nav-btn" data-section="flashcards">
+        <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M6 6V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v2"/><line x1="2" y1="11" x2="22" y2="11"/></svg>
+        <span>Flashcards</span>
+      </button>
+      <button class="nav-btn" data-section="quiz">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        <span>Practice Quiz</span>
+      </button>
+      <button class="nav-btn" data-section="glossary">
+        <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="15" y2="11"/></svg>
+        <span>Glossary</span>
+      </button>
+      <button class="nav-btn" data-section="cheatsheets">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+        <span>Cheat Sheets</span>
+      </button>
+      <button class="nav-btn" data-section="progress">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <span>Progress</span>
+      </button>
+    </div>
+    <div class="nav-footer">Core 1 · Core 2 · v1.0</div>
+    <div id="container-4b8954c52891ad6835696bb1133ff0e6"></div>
+    <div class="sidebar-ad">
+      <script>
+        atOptions = {
+          'key' : 'fe583824f2daf35ccf69eadcb0b4d150',
+          'format' : 'iframe',
+          'height' : 60,
+          'width' : 468,
+          'params' : {}
+        };
+      </script>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════ BOTTOM NAV (mobile) -->
+  <nav id="bottom-nav">
+    <button class="nav-btn active" data-section="dashboard">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="nav-btn" data-section="flashcards">
+      <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M6 6V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v2"/><line x1="2" y1="11" x2="22" y2="11"/></svg>
+      <span>Cards</span>
+    </button>
+    <button class="nav-btn" data-section="quiz">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <span>Quiz</span>
+    </button>
+    <button class="nav-btn" data-section="glossary">
+      <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span>Glossary</span>
+    </button>
+    <button class="nav-btn" data-section="cheatsheets">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+      <span>Sheets</span>
+    </button>
+    <button class="nav-btn" data-section="progress">
+      <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      <span>Progress</span>
+    </button>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════════ MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- ─────────────────────────────────────── DASHBOARD -->
+    <section id="section-dashboard" class="section active">
+      <div class="section-header">
+        <h1 class="section-title"><span class="accent">CompTIA A+</span> Study Tool</h1>
+        <p class="section-desc">Core 1 (220-1201) &amp; Core 2 (220-1202) Exam Prep</p>
+      </div>
+
+      <div class="stats-grid" id="dash-stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon cyan">⊕</div>
+          <div class="stat-value" id="stat-cards-mastered">0</div>
+          <div class="stat-label">Cards Mastered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon amber">◉</div>
+          <div class="stat-value" id="stat-cards-review">0</div>
+          <div class="stat-label">Need Review</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon cyan">✓</div>
+          <div class="stat-value" id="stat-quiz-accuracy">—</div>
+          <div class="stat-label">Quiz Accuracy</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon amber">⊞</div>
+          <div class="stat-value" id="stat-quizzes-taken">0</div>
+          <div class="stat-label">Quizzes Taken</div>
+        </div>
+      </div>
+
+      <div class="dash-grid">
+        <div class="dash-panel">
+          <div class="panel-header"><span class="badge-core1">CORE 1</span> 220-1201 Domain Progress</div>
+          <div class="domain-list" id="dash-core1-domains"></div>
+        </div>
+        <div class="dash-panel">
+          <div class="panel-header"><span class="badge-core2">CORE 2</span> 220-1202 Domain Progress</div>
+          <div class="domain-list" id="dash-core2-domains"></div>
+        </div>
+      </div>
+
+      <div class="dash-panel focus-panel">
+        <div class="panel-header">
+          <svg viewBox="0 0 24 24" class="panel-icon"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Today's Focus
+        </div>
+        <div id="focus-topics" class="focus-topics"></div>
+      </div>
+
+      <div class="quick-launch">
+        <div class="panel-header">Quick Launch</div>
+        <div class="quick-btns">
+          <button class="quick-btn" data-section="flashcards">
+            <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><line x1="2" y1="11" x2="22" y2="11"/></svg>
+            Flashcards
+            <span class="quick-desc">Flip &amp; memorize</span>
+          </button>
+          <button class="quick-btn" data-section="quiz">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            Practice Quiz
+            <span class="quick-desc">Test your knowledge</span>
+          </button>
+          <button class="quick-btn" data-section="glossary">
+            <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Glossary
+            <span class="quick-desc">Terms &amp; definitions</span>
+          </button>
+          <button class="quick-btn" data-section="cheatsheets">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+            Cheat Sheets
+            <span class="quick-desc">Quick reference</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────── FLASHCARDS -->
+    <section id="section-flashcards" class="section">
+      <div class="section-header">
+        <h1 class="section-title">Flashcards</h1>
+      </div>
+
+      <div class="fc-controls-bar">
+        <div class="fc-filters">
+          <select id="fc-exam" class="ctrl-select">
+            <option value="all">All Exams</option>
+            <option value="core1">Core 1 (220-1201)</option>
+            <option value="core2">Core 2 (220-1202)</option>
+          </select>
+          <select id="fc-domain" class="ctrl-select">
+            <option value="all">All Domains</option>
+          </select>
+          <select id="fc-difficulty" class="ctrl-select">
+            <option value="all">All Levels</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+          <select id="fc-status-filter" class="ctrl-select">
+            <option value="all">All Cards</option>
+            <option value="review">Needs Review</option>
+            <option value="know">Know It</option>
+            <option value="new">New Only</option>
+          </select>
+        </div>
+        <div class="fc-actions">
+          <button class="ctrl-btn" id="fc-shuffle-btn">⇌ Shuffle</button>
+          <button class="ctrl-btn" id="fc-reset-deck-btn">↺ Reset Deck</button>
+        </div>
+      </div>
+
+      <div class="fc-progress-row">
+        <div class="fc-counter"><span id="fc-current-num">1</span> / <span id="fc-total-num">0</span></div>
+        <div class="fc-mini-stats">
+          <span class="mini-know" id="fc-know-count">✓ 0 Know</span>
+          <span class="mini-review" id="fc-review-count">↺ 0 Review</span>
+          <span class="mini-skip" id="fc-skip-count">→ 0 Skip</span>
+        </div>
+      </div>
+
+      <div class="fc-deck-progress">
+        <div id="fc-deck-bar" class="fc-deck-bar"></div>
+      </div>
+
+      <div class="flashcard-area">
+        <div class="flashcard-wrapper" id="fc-wrapper">
+          <div class="flashcard" id="flashcard" tabindex="0">
+            <div class="flashcard-face flashcard-front">
+              <div class="fc-badge-row">
+                <span class="fc-exam-badge" id="fc-exam-badge">CORE 1</span>
+                <span class="fc-domain-badge" id="fc-domain-badge">Networking</span>
+                <span class="fc-diff-badge" id="fc-diff-badge">Easy</span>
+              </div>
+              <div class="fc-face-label">QUESTION / TERM</div>
+              <div class="fc-text" id="fc-front-text"></div>
+              <div class="fc-flip-hint">[ Space ] or tap to flip</div>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <div class="fc-face-label">ANSWER / DEFINITION</div>
+              <div class="fc-text" id="fc-back-text"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fc-nav-row">
+        <button class="fc-nav-btn" id="fc-prev-btn">← Prev</button>
+        <div class="fc-mark-btns">
+          <button class="mark-btn mark-know" id="fc-mark-know" title="Key: 1">✓ Know It</button>
+          <button class="mark-btn mark-review" id="fc-mark-review" title="Key: 2">↺ Review</button>
+          <button class="mark-btn mark-skip" id="fc-mark-skip" title="Key: 3">→ Skip</button>
+        </div>
+        <button class="fc-nav-btn" id="fc-next-btn">Next →</button>
+      </div>
+
+      <div class="kb-hints">
+        <span>← → Navigate</span>
+        <span>Space Flip</span>
+        <span>1 Know It</span>
+        <span>2 Review</span>
+        <span>3 Skip</span>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────── QUIZ -->
+    <section id="section-quiz" class="section">
+
+      <!-- Setup Screen -->
+      <div id="quiz-setup">
+        <div class="section-header">
+          <h1 class="section-title">Practice Quiz</h1>
+          <p class="section-desc">Configure your session and test your knowledge</p>
+        </div>
+        <div class="quiz-setup-grid">
+          <div class="setup-card">
+            <label class="setup-label">Exam</label>
+            <select id="quiz-exam" class="ctrl-select full-width">
+              <option value="all">All Exams</option>
+              <option value="core1">Core 1 (220-1201)</option>
+              <option value="core2">Core 2 (220-1202)</option>
+            </select>
+          </div>
+          <div class="setup-card">
+            <label class="setup-label">Domain</label>
+            <select id="quiz-domain" class="ctrl-select full-width">
+              <option value="all">All Domains</option>
+            </select>
+          </div>
+          <div class="setup-card">
+            <label class="setup-label">Number of Questions</label>
+            <div class="count-opts">
+              <button class="count-btn active" data-count="10">10</button>
+              <button class="count-btn" data-count="25">25</button>
+              <button class="count-btn" data-count="50">50</button>
+            </div>
+          </div>
+          <div class="setup-card">
+            <label class="setup-label">Mode</label>
+            <div class="mode-opts">
+              <label class="mode-opt">
+                <input type="radio" name="quiz-mode" value="untimed" checked> Untimed
+              </label>
+              <label class="mode-opt">
+                <input type="radio" name="quiz-mode" value="timed"> Timed (2 min/q)
+              </label>
+            </div>
+          </div>
+          <div class="setup-card">
+            <label class="setup-label">Difficulty</label>
+            <select id="quiz-difficulty" class="ctrl-select full-width">
+              <option value="all">All Difficulties</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+          <div class="setup-card setup-info-card">
+            <div class="setup-info-icon">?</div>
+            <div>
+              <div class="setup-info-title">Tip</div>
+              <div class="setup-info-text">Scenario questions simulate real A+ exam situations. Review weak domains in the Progress tab after each session.</div>
+            </div>
+          </div>
+        </div>
+        <button class="primary-btn large-btn" id="start-quiz-btn">Start Quiz →</button>
+      </div>
+
+      <!-- Active Quiz Screen -->
+      <div id="quiz-active" style="display:none">
+        <div class="quiz-top-bar">
+          <div class="quiz-progress-text" id="quiz-progress-text">Question 1 of 10</div>
+          <div class="quiz-timer-wrap">
+            <div class="quiz-timer" id="quiz-timer" style="display:none">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span id="quiz-timer-value">2:00</span>
+            </div>
+          </div>
+        </div>
+        <div class="quiz-prog-track">
+          <div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div>
+        </div>
+        <div class="quiz-q-card">
+          <div class="quiz-meta-row">
+            <span class="fc-exam-badge" id="quiz-exam-badge">CORE 1</span>
+            <span class="fc-domain-badge" id="quiz-domain-badge">Networking</span>
+            <span class="quiz-type-badge" id="quiz-type-badge">Factual</span>
+          </div>
+          <div class="quiz-question" id="quiz-question-text"></div>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-explanation" id="quiz-explanation" style="display:none">
+            <div class="explanation-header">Explanation</div>
+            <div id="explanation-text"></div>
+          </div>
+          <button class="primary-btn" id="quiz-next-btn" style="display:none">Next Question →</button>
+          <button class="primary-btn" id="quiz-finish-btn" style="display:none">See Results →</button>
+        </div>
+      </div>
+
+      <!-- Results Screen -->
+      <div id="quiz-results" style="display:none">
+        <div class="results-header">
+          <h2 class="results-title">Quiz Complete!</h2>
+          <div class="results-score-ring">
+            <svg viewBox="0 0 120 120" class="score-ring-svg">
+              <circle cx="60" cy="60" r="52" class="ring-bg"/>
+              <circle cx="60" cy="60" r="52" class="ring-fill" id="ring-fill-circle"/>
+            </svg>
+            <div class="score-ring-text">
+              <div class="score-pct" id="result-pct">75%</div>
+              <div class="score-label">Score</div>
+            </div>
+          </div>
+          <div class="result-summary">
+            <span id="result-correct-count">7 Correct</span>
+            <span class="result-sep">·</span>
+            <span id="result-wrong-count">3 Incorrect</span>
+            <span class="result-sep">·</span>
+            <span id="result-time-taken">—</span>
+          </div>
+        </div>
+
+        <div class="results-breakdown">
+          <h3 class="breakdown-title">Domain Breakdown</h3>
+          <div id="results-domain-grid"></div>
+        </div>
+
+        <div class="results-review" id="results-review-section">
+          <h3 class="breakdown-title">Answer Review</h3>
+          <div id="results-review-list"></div>
+        </div>
+
+        <div class="results-actions">
+          <button class="primary-btn" id="new-quiz-btn">New Quiz</button>
+          <button class="secondary-btn" data-section="progress">View Progress →</button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ─────────────────────────────────────── GLOSSARY -->
+    <section id="section-glossary" class="section">
+      <div class="section-header">
+        <h1 class="section-title">Vocabulary &amp; Concepts</h1>
+        <p class="section-desc">Searchable reference — <span id="gloss-count">0</span> terms</p>
+      </div>
+
+      <div class="glossary-controls">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="gloss-search" class="search-input" placeholder="Search terms, definitions, ports...">
+        </div>
+        <div class="gloss-filters">
+          <select id="gloss-exam" class="ctrl-select">
+            <option value="all">All Exams</option>
+            <option value="core1">Core 1</option>
+            <option value="core2">Core 2</option>
+            <option value="both">Both</option>
+          </select>
+          <select id="gloss-category" class="ctrl-select">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+        <div class="gloss-showing" id="gloss-showing">Showing all terms</div>
+      </div>
+
+      <div id="glossary-list" class="glossary-list"></div>
+    </section>
+
+    <!-- ─────────────────────────────────────── CHEAT SHEETS -->
+    <section id="section-cheatsheets" class="section">
+      <div class="section-header">
+        <h1 class="section-title">Standards &amp; Cheat Sheets</h1>
+        <p class="section-desc">Quick-reference tables for exam day</p>
+      </div>
+
+      <div class="cs-tab-bar" id="cs-tabs">
+        <button class="cs-tab active" data-table="ports">Port Numbers</button>
+        <button class="cs-tab" data-table="wireless">Wireless</button>
+        <button class="cs-tab" data-table="cables">Cables</button>
+        <button class="cs-tab" data-table="connectors">Connectors</button>
+        <button class="cs-tab" data-table="raid">RAID</button>
+        <button class="cs-tab" data-table="osi">OSI Model</button>
+        <button class="cs-tab" data-table="ip">IP Addressing</button>
+        <button class="cs-tab" data-table="printers">Printers</button>
+        <button class="cs-tab" data-table="domains">Exam Domains</button>
+        <button class="cs-tab" data-table="windows">Windows Tools</button>
+      </div>
+
+      <div class="cs-search-row">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="cs-search" class="search-input" placeholder="Filter table rows...">
+        </div>
+      </div>
+
+      <div id="cs-table-container" class="cs-table-container"></div>
+    </section>
+
+    <!-- ─────────────────────────────────────── PROGRESS -->
+    <section id="section-progress" class="section">
+      <div class="section-header progress-section-header">
+        <h1 class="section-title">Study Progress</h1>
+        <button class="danger-btn" id="reset-progress-btn">⚠ Reset All Progress</button>
+      </div>
+
+      <div class="progress-grid">
+        <!-- Radar Chart -->
+        <div class="progress-panel radar-panel">
+          <div class="panel-header">Domain Mastery Radar</div>
+          <div class="radar-wrapper">
+            <svg id="radar-svg" viewBox="0 0 380 380" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+        </div>
+
+        <!-- Overall Stats -->
+        <div class="progress-panel">
+          <div class="panel-header">Overall Statistics</div>
+          <div id="progress-overall-stats" class="progress-stats-list"></div>
+        </div>
+      </div>
+
+      <div class="progress-domains-section">
+        <div class="progress-panel">
+          <div class="panel-header"><span class="badge-core1">CORE 1</span> 220-1201 — Domain Mastery</div>
+          <div id="progress-core1-list" class="progress-bar-list"></div>
+        </div>
+        <div class="progress-panel">
+          <div class="panel-header"><span class="badge-core2">CORE 2</span> 220-1202 — Domain Mastery</div>
+          <div id="progress-core2-list" class="progress-bar-list"></div>
+        </div>
+      </div>
+
+      <div class="progress-panel weak-panel">
+        <div class="panel-header">
+          <svg viewBox="0 0 24 24" class="panel-icon"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          Weak Spots — Prioritize These
+        </div>
+        <div id="weak-spots-list" class="weak-spots-list"></div>
+      </div>
+
+      <div class="progress-panel">
+        <div class="panel-header">Recent Quiz Sessions</div>
+        <div id="quiz-history-list" class="history-list"></div>
+      </div>
+
+    </section>
+
+  </main><!-- /main-content -->
+</div><!-- /app -->
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script async="async" data-cfasync="false" src="https://pl29559782.effectivecpmnetwork.com/4b8954c52891ad6835696bb1133ff0e6/invoke.js"></script>
+<script src="https://www.highperformanceformat.com/fe583824f2daf35ccf69eadcb0b4d150/invoke.js"></script>
+</body>
+</html>
